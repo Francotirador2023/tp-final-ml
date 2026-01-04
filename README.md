@@ -1,4 +1,4 @@
-# 🫀 Heart Disease Clustering & Prediction System
+# Heart Disease Clustering & Prediction System 🫀 
 
 ![Python](https://img.shields.io/badge/Python-3.10-blue?style=for-the-badge&logo=python&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/scikitlearn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
@@ -12,7 +12,7 @@ Este proyecto implementa un **sistema híbrido de Inteligencia Artificial** dise
 1.  **Descubrimiento de Patrones (No Supervisado):** Uso de **Clustering (K-Means)** para segmentar a los pacientes en grupos de riesgo basados en sus características clínicas, sin etiquetas previas.
 2.  **Predicción Clínica (Supervisado):** Entrenamiento de un modelo de **Clasificación (Random Forest / Gradient Boosting)** para asignar nuevos pacientes a estos perfiles de riesgo con alta precisión.
 
-## 🚀 Características Principales
+## Características Principales
 
 *   **Análisis Exploratorio (EDA):** Limpieza profunda de datos, imputación estadística (SimpleImputer) y análisis de correlaciones.
 *   **Segmentación Inteligente:** Agrupamiento de pacientes en 3 clusters clínicos definidos:
@@ -30,7 +30,7 @@ Este proyecto implementa un **sistema híbrido de Inteligencia Artificial** dise
 *   **Visualización:** Matplotlib (Seaborn style)
 *   **Dataset:** UCI Heart Disease Dataset
 
-## 📊 Estructura del Proyecto
+## Estructura del Proyecto 📊 
 
 ```bash
 tp-final-ml/
@@ -41,7 +41,7 @@ tp-final-ml/
 └── README.md                             # Documentación
 ```
 
-## 💻 Instalación y Uso
+## Instalación y Uso 💻 
 
 1.  **Clonar el repositorio:**
     ```bash
@@ -57,7 +57,7 @@ tp-final-ml/
 3.  **Ejecutar:**
     Abrir el archivo `.ipynb` en Jupyter Notebook, Google Colab o VS Code y ejecutar las celdas secuencialmente.
 
-## 📈 Resultados
+## Resultados 📈 
 
 El modelo demostró ser eficaz en la identificación de patrones latentes no obvios en un análisis superficial, permitiendo una **segmentación proactiva** de los pacientes antes de que ocurran eventos cardíacos graves.
 
